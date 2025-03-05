@@ -1,0 +1,1 @@
+https://learnnear.club/courses/near-certified-developer/
