@@ -1,0 +1,1 @@
+https://dev.near.org/applications
