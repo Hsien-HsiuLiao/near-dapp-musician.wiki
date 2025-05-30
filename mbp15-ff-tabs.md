@@ -9,3 +9,12 @@ https://www.near-sdk.io/contract-structure/nesting#traditional-approach-for-uniq
 https://docs.near.org/web3-apps/quickstart
 
 https://docs.near.org/smart-contracts/quickstart
+
+https://wallet.near.org/ - A new era for NEAR wallets
+Wasn't this site a wallet?
+
+wallet.near.org's wallet service has been discontinued
+
+If you have not already done so, please import your account to a new wallet using your recovery phrase. If you created an email or text message backup, your recovery link will still work but now defaults to [app.mynearwallet.com](https://app.mynearwallet.com/)
+
+If you think you have a recovery backup email but are not sure how to find it, search your email for "Near Wallet Recovery" in the subject line (include quotes for better results)
